@@ -1,0 +1,6 @@
+{
+  "name": "食安微觀研習室 — Chapter 7 細菌與防腐劑研習平台",
+  "description": "依據《細菌及防腐劑不是我們想像中的那麼壞》教材設計之互動式學習平台，整合微生物與防腐劑毒理模擬、學習字卡、模擬測驗、實務情境分析及 PDF 學習報告輸出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
